@@ -24,8 +24,8 @@ Restaurant tools used across Türkiye, HR and transport apps for teams on the mo
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="6+ years shipping mobile software, 13+ apps live on Google Play and the App Store, 58 freelance clients worldwide, 300+ stars on open source repos" src="assets/stats-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://admin.muratozturk.dev/gh/stats.svg?theme=dark">
+  <img alt="6+ years shipping mobile software, 13+ apps live on Google Play and the App Store, 58 freelance clients worldwide, and the live star count of my open source repos" src="https://admin.muratozturk.dev/gh/stats.svg?theme=light" width="100%">
 </picture>
 
 <br><br>
@@ -42,8 +42,9 @@ Restaurant tools used across Türkiye, HR and transport apps for teams on the mo
     <td width="33%" valign="top">
       <img src="assets/icon-homescape.png" width="52" alt="Homescape icon"><br>
       <b>Homescape</b><br>
-      <sub>A Home Assistant home as a live 3D dollhouse in the browser. No model files: every 3D object is generated in code, and I wrote that code with AI. 14 languages.</sub><br>
-      <sub><a href="https://homescape.muratozturk.dev">Live demo</a> · <a href="https://github.com/muratozturkdev/homescape">GitHub</a></sub>
+      <sub>A Home Assistant home as a live 3D dollhouse in the browser. No model files: every 3D object is generated in code, and I wrote that code with AI. 14 languages, and my most starred repo within two weeks.</sub><br>
+      <sub><a href="https://homescape.muratozturk.dev">Live demo</a> · <a href="https://github.com/muratozturkdev/homescape">GitHub</a></sub><br>
+      <a href="https://github.com/muratozturkdev/homescape/stargazers"><img alt="Homescape GitHub stars" src="https://img.shields.io/github/stars/muratozturkdev/homescape?style=flat-square&logo=github&label=stars&labelColor=12110f&color=ff4f1f"></a>
     </td>
     <td width="33%" valign="top">
       <img src="assets/icon-apf.png" width="52" alt="APF icon"><br>
@@ -88,8 +89,9 @@ Restaurant tools used across Türkiye, HR and transport apps for teams on the mo
     <td width="33%" valign="top">
       <img src="assets/icon-mova.png" width="52" alt="Mova icon"><br>
       <b>Mova</b><br>
-      <sub>My most starred repo: a TMDb movie app built as a clean architecture reference, also on Google Play.</sub><br>
-      <sub><a href="https://github.com/muratozturkdev/Mova">GitHub</a> · <a href="https://play.google.com/store/apps/details?id=com.muratozturk.mova">Google Play</a></sub>
+      <sub>A TMDb movie app built as a clean architecture reference, also on Google Play.</sub><br>
+      <sub><a href="https://github.com/muratozturkdev/Mova">GitHub</a> · <a href="https://play.google.com/store/apps/details?id=com.muratozturk.mova">Google Play</a></sub><br>
+      <a href="https://github.com/muratozturkdev/Mova/stargazers"><img alt="Mova GitHub stars" src="https://img.shields.io/github/stars/muratozturkdev/Mova?style=flat-square&logo=github&label=stars&labelColor=12110f&color=ff4f1f"></a>
     </td>
     <td width="33%" valign="top">
       <img src="assets/icon-samba.png" width="52" alt="Samba Patron icon"><br>
@@ -107,7 +109,7 @@ Restaurant tools used across Türkiye, HR and transport apps for teams on the mo
   </tr>
 </table>
 
-<sub>Open source too: <a href="https://github.com/muratozturkdev/Mova">Mova</a>, <a href="https://github.com/muratozturkdev/OpenAI-Dall-E-2">OpenAI DALL·E 2 client</a>, <a href="https://github.com/muratozturkdev/Kotlin-Order-Food-App">Order Food app</a>, and merged pull requests to <a href="https://github.com/vorssaint/vorssaint-utils/pulls?q=is%3Apr+author%3Amuratozturkdev">vorssaint-utils</a> (30k stars).</sub>
+<sub>Open source too: <a href="https://github.com/muratozturkdev/homescape">Homescape</a>, <a href="https://github.com/muratozturkdev/Mova">Mova</a>, <a href="https://github.com/muratozturkdev/OpenAI-Dall-E-2">OpenAI DALL·E 2 client</a>, <a href="https://github.com/muratozturkdev/Kotlin-Order-Food-App">Order Food app</a>, and merged pull requests to <a href="https://github.com/vorssaint/vorssaint-utils/pulls?q=is%3Apr+author%3Amuratozturkdev">vorssaint-utils</a> (30k stars).</sub>
 
 <br><br>
 
